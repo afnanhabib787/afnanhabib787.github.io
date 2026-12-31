@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Adaptive Clinical GraphRAG combines MIMIC-IV, clinical notes, Neo4j, vector retrieval, Text2Cypher, evidence provenance, and an interactive dashboard." />
-  <meta name="theme-color" content="#0b1728" />
+  <meta name="theme-color" content="#ffffff" />
   <link rel="canonical" href="https://afnanhabib787.github.io/projects/adaptive-clinical-graphrag.html" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Afnan Habib" />
@@ -22,33 +22,33 @@
   <meta name="twitter:image:alt" content="Adaptive Clinical GraphRAG retrieval dashboard and graph evidence pathways" />
   <title>Adaptive Clinical GraphRAG | Afnan Habib</title>
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css?v=20260827c" />
+  <link rel="stylesheet" href="../academic.css" />
+  <link rel="stylesheet" href="../styles.css?v=academic1" />
   <script defer src="https://cloud.umami.is/script.js" data-website-id="0ba1a3ae-deec-49dd-ba07-978f05b9e4ec" data-domains="afnanhabib787.github.io"></script>
 </head>
 <body class="project-page graphrag-page">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header project-header">
-    <nav class="nav container" aria-label="Project navigation">
-      <a class="brand" href="../index.html" aria-label="Afnan Habib, home"><span class="brand-mark" aria-hidden="true">AH</span><span>AFNAN HABIB</span></a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span><span class="sr-only">Open navigation</span></button>
-      <div class="nav-links" id="nav-links"><a href="../index.html#work">Work</a><a href="../index.html#publications">Publications</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a><a class="nav-cta" href="../AfnanHabib_CV.pdf" target="_blank" data-umami-event="cv-open" data-umami-event-location="project-navigation">CV <span aria-hidden="true">↗</span></a></div>
-    </nav>
-  </header>
+  <nav class="main-nav" aria-label="Project navigation">
+    <a href="../index.html">Home</a>
+    <a href="../index.html#publications">Publications</a>
+    <a href="../index.html#work">Projects</a>
+    <a href="../index.html#demos">Demos</a>
+    <a href="../index.html#about">About</a>
+    <a href="../index.html#contact">Contact</a>
+    <a href="../AfnanHabib_CV.pdf" target="_blank" rel="noreferrer" data-umami-event="cv-open" data-umami-event-location="project-navigation">CV ↗</a>
+  </nav>
 
   <main id="main">
     <section class="project-hero graphrag-hero">
       <div class="container graphrag-hero-grid">
-        <div class="project-hero-copy reveal in-view">
+        <div class="project-hero-copy">
           <a class="back-link" href="../index.html#work">← Back to selected work</a>
           <p class="kicker"><span></span> Latest Project · Clinical AI</p>
           <h1>Adaptive Clinical GraphRAG</h1>
           <p class="project-deck">Hybrid clinical retrieval across structured records, notes, graph paths, and source evidence.</p>
           <div class="project-hero-actions"><a class="button button-primary" href="#architecture">Explore architecture <span aria-hidden="true">↓</span></a><a class="button button-ghost" href="#dashboard">View system interface <span aria-hidden="true">↓</span></a></div>
         </div>
-        <dl class="project-facts reveal in-view">
+        <dl class="project-facts">
           <div><dt>Clinical data</dt><dd>MIMIC-IV · MIMIC-IV-Note</dd></div>
           <div><dt>Knowledge layer</dt><dd>Neo4j medical knowledge graph</dd></div>
           <div><dt>Retrieval</dt><dd>Vector · Text2Cypher · Hybrid Vector + Cypher</dd></div>
@@ -59,15 +59,15 @@
 
     <section class="project-narrative section">
       <div class="container narrow-grid">
-        <div class="narrative-label reveal"><p class="eyebrow dark">The retrieval problem</p><span>01</span></div>
-        <div class="narrative-copy reveal"><h2>Clinical evidence lives in both structured records and narrative notes.</h2><p>Adaptive Clinical GraphRAG brings those sources into one retrieval experience. Semantic similarity can surface relevant text, graph queries can follow explicit relationships, and the interface keeps supporting evidence and provenance close to the answer.</p></div>
+        <div class="narrative-label"><p class="eyebrow dark">The retrieval problem</p><span>01</span></div>
+        <div class="narrative-copy"><h2>Clinical evidence lives in both structured records and narrative notes.</h2><p>Adaptive Clinical GraphRAG brings those sources into one retrieval experience. Semantic similarity can surface relevant text, graph queries can follow explicit relationships, and the interface keeps supporting evidence and provenance close to the answer.</p></div>
       </div>
     </section>
 
     <section class="graphrag-architecture section" id="architecture">
       <div class="container">
-        <header class="section-heading reveal"><h2 class="eyebrow">Adaptive retrieval architecture</h2><p class="section-aside">Semantic search · Graph reasoning · Source evidence</p></header>
-        <ol class="graphrag-flow reveal" aria-label="Adaptive Clinical GraphRAG retrieval flow">
+        <header class="section-heading"><h2 class="eyebrow">Adaptive retrieval architecture</h2><p class="section-aside">Semantic search · Graph reasoning · Source evidence</p></header>
+        <ol class="graphrag-flow" aria-label="Adaptive Clinical GraphRAG retrieval flow">
           <li><span>01</span><strong>Clinical question</strong><p>Natural-language information need</p></li>
           <li><span>02</span><strong>Vector retrieval</strong><p>Semantic matches from clinical content</p></li>
           <li><span>03</span><strong>Text2Cypher</strong><p>Question translated into graph retrieval</p></li>
@@ -80,8 +80,8 @@
 
     <section class="graphrag-data section">
       <div class="container graphrag-data-grid">
-        <div class="reveal"><p class="eyebrow dark">Data + knowledge layer</p><h2>Structured clinical data meets narrative context.</h2><p>The system is organized around MIMIC-IV and MIMIC-IV-Note, with Neo4j providing the graph layer for relationship-aware retrieval.</p></div>
-        <dl class="graphrag-data-list reveal">
+        <div><p class="eyebrow dark">Data + knowledge layer</p><h2>Structured clinical data meets narrative context.</h2><p>The system is organized around MIMIC-IV and MIMIC-IV-Note, with Neo4j providing the graph layer for relationship-aware retrieval.</p></div>
+        <dl class="graphrag-data-list">
           <div><dt>MIMIC-IV</dt><dd>Structured clinical records</dd></div>
           <div><dt>MIMIC-IV-Note</dt><dd>Clinical narrative content</dd></div>
           <div><dt>Neo4j</dt><dd>Medical knowledge graph and Cypher retrieval</dd></div>
@@ -92,8 +92,8 @@
 
     <section class="graphrag-interface section" id="dashboard">
       <div class="container">
-        <header class="section-title reveal"><div><p class="eyebrow">Interactive dashboard</p><h2>Query, graph paths, and provenance—together.</h2></div><p>The interface brings retrieval modes and supporting evidence into one inspection surface.</p></header>
-        <figure class="graphrag-dashboard reveal">
+        <header class="section-title"><div><p class="eyebrow">Interactive dashboard</p><h2>Query, graph paths, and provenance—together.</h2></div><p>The interface brings retrieval modes and supporting evidence into one inspection surface.</p></header>
+        <figure class="graphrag-dashboard">
           <div class="graph-ui" aria-hidden="true">
             <div class="graph-ui-bar"><span>ADAPTIVE CLINICAL GRAPHRAG</span><span>HYBRID RETRIEVAL</span></div>
             <div class="graph-ui-body">
@@ -113,19 +113,19 @@
 
     <section class="graphrag-capabilities section">
       <div class="container scope-grid">
-        <div class="scope-copy reveal"><p class="eyebrow">System capabilities</p><h2>Retrieval that can adapt to the question.</h2><p>The interface exposes complementary retrieval pathways instead of reducing every clinical question to a single search mode.</p></div>
-        <div class="scope-matrix reveal"><div class="matrix-head"><span>Pathway</span><span>Role</span></div><div><strong>Vector</strong><span>Find semantically related clinical content</span></div><div><strong>Text2Cypher</strong><span>Translate questions into graph queries</span></div><div><strong>Hybrid</strong><span>Combine semantic retrieval with connected graph evidence</span></div><div><strong>Provenance</strong><span>Keep retrieved evidence linked to its source context</span></div></div>
+        <div class="scope-copy"><p class="eyebrow">System capabilities</p><h2>Retrieval that can adapt to the question.</h2><p>The interface exposes complementary retrieval pathways instead of reducing every clinical question to a single search mode.</p></div>
+        <div class="scope-matrix"><div class="matrix-head"><span>Pathway</span><span>Role</span></div><div><strong>Vector</strong><span>Find semantically related clinical content</span></div><div><strong>Text2Cypher</strong><span>Translate questions into graph queries</span></div><div><strong>Hybrid</strong><span>Combine semantic retrieval with connected graph evidence</span></div><div><strong>Provenance</strong><span>Keep retrieved evidence linked to its source context</span></div></div>
       </div>
     </section>
 
     <section class="contributions contribution-personal section">
       <div class="container">
-        <header class="section-title reveal"><div><p class="eyebrow dark">My contribution</p><h2>Clinical retrieval, built as an inspectable system.</h2></div><p>This contribution summary reflects the RAG, agentic-AI, graph/vector database, and real-time retrieval responsibilities documented in my CV.</p></header>
+        <header class="section-title"><div><p class="eyebrow dark">My contribution</p><h2>Clinical retrieval, built as an inspectable system.</h2></div><p>This contribution summary reflects the RAG, agentic-AI, graph/vector database, and real-time retrieval responsibilities documented in my CV.</p></header>
         <div class="contribution-list">
-          <article class="reveal"><span>01</span><h3>Retrieval design</h3><p>Developed clinical RAG and agentic-AI workflows that combine vector and graph database retrieval.</p></article>
-          <article class="reveal"><span>02</span><h3>Evidence access</h3><p>Worked on real-time retrieval pathways that keep supporting clinical evidence available to downstream workflows.</p></article>
-          <article class="reveal"><span>03</span><h3>System integration</h3><p>Applied that research scope to an interactive workflow spanning structured records, narrative notes, graph paths, and provenance.</p></article>
-          <article class="reveal"><span>04</span><h3>Research context</h3><p>Developed within my AISSLab research on retrieval-augmented generation and agentic medical AI.</p></article>
+          <article><span>01</span><h3>Retrieval design</h3><p>Developed clinical RAG and agentic-AI workflows that combine vector and graph database retrieval.</p></article>
+          <article><span>02</span><h3>Evidence access</h3><p>Worked on real-time retrieval pathways that keep supporting clinical evidence available to downstream workflows.</p></article>
+          <article><span>03</span><h3>System integration</h3><p>Applied that research scope to an interactive workflow spanning structured records, narrative notes, graph paths, and provenance.</p></article>
+          <article><span>04</span><h3>Research context</h3><p>Developed within my AISSLab research on retrieval-augmented generation and agentic medical AI.</p></article>
         </div>
       </div>
     </section>
@@ -134,6 +134,6 @@
   </main>
 
   <footer><div class="container footer-grid"><p>© <span id="year"></span> Afnan Habib</p><p>Adaptive Clinical GraphRAG · Clinical retrieval system</p><a href="#main">Back to top ↑</a></div></footer>
-  <script src="../script.js?v=20260827b"></script>
+  <script src="../script.js?v=academic1"></script>
 </body>
 </html>
